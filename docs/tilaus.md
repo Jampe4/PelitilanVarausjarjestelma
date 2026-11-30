@@ -1,8 +1,12 @@
 # Tilaus ja tarkennukset
 
-Tarkennusten vastaukset on kirjattu siinä muodossa kuin ne olivat muistiinpanoissa. Puuttuvia vastauksia ei ole päätelty.
+Tarkennusten vastaukset on kirjattu sanatarkasti asiakkaan sanoin lainausmerkeissä. Puuttuvia vastauksia ei ole päätelty; ne ovat osiossa "Kysymättä jääneet".
 
 ## Tilaus
+
+Opiskelijakunta ylläpitää kampuksen **pelihuonetta**. Siellä on pelitietokoneita ja konsoleita. Nyt varaukset tehdään Discord-kanavalla ja oven paperilapulla. Se ei toimi: sama kone on luvattu kahdelle, joku istuu koneella koko iltapäivän, ja turnauspäivänä tilassa on ihmisiä, jotka "varasivat koneen viime viikolla".
+
+Asiakas kuvaa tarpeen näin:
 
 > Opiskelijan pitää pystyä varaamaan yksi pelipiste tietyksi ajaksi. Henkilökunnan pitää pystyä järjestämään tapahtuma, joka varaa koko tilan. Kenen tahansa pitää nähdä, mikä on vapaana juuri nyt ja tänään.
 >
@@ -16,11 +20,15 @@ Tarkennusten vastaukset on kirjattu siinä muodossa kuin ne olivat muistiinpanoi
 
 | Kysymys | Asiakkaan vastaus |
 | --- | --- |
-| Voiko varata useampaa pelipistettä? | "kyllä" |
+| Voiko varata useampaa pelipistettä? | "Kyllä yksi opiskelija voi varata useamman pelipisteen" |
 | Aukioloajat? | "klo 8 - 20" |
 | Yläraja? | "4 tuntia kerralla yhdeksi päiväksi" |
-| Kannattaisiko olla alaraja? | "30 minuutia" |
+| alaraja? | "30 minuutia" |
+| Ajanvarauksen Tarkkuus |  "15 minuuttia" |
 | Voiko nähdä myös muiden päivien varaukset? | "kyllä" |
+| Lasketaanko kaverille tehty varaus varaajan vai kaverin kiintiöön? Pitääkö kaverin olla järjestelmän käyttäjä? | "Kaverin ei tarvitse olla järjestelmän käyttäjä" |
+| Pitääkö perua jonkin ajan ennen alkua (esim. 1 h), vai riittääkö sekunti ennen? Voiko varausta muuttaa tai lyhentää, vai pitääkö se perua ja tehdä uusi? Voiko käynnissä olevan varauksen lopettaa aiemmin? | "Varauksen voi perua milloin tahansa ennen varauksen alkua" |
+| Kuinka kauan kirjautumiskoodi on voimassa, montako yritystä sallitaan, ja kuinka pitkä istunto on? | "Kirjautumis koodi on aina eikä sitä tarvitse tehdä kuin kerran" |
 | Kuinka kauaksi tulevaisuuteen varauksen voi tehdä? | "lukukausittain, kuukaus-2kuukautta etukäteen" |
 | Voiko henkilökunta hallinnoida varauksia? | "pitää olla" |
 | Kieli? | "Suomi englanti" |
@@ -30,6 +38,14 @@ Tarkennusten vastaukset on kirjattu siinä muodossa kuin ne olivat muistiinpanoi
 | Ilmoitukset? | "Ilmoitusjärjestelmä jotta tietää onko admin varannut tilan ja milloin se ei ole käytettävissä" |
 | Millaisille laitteille tehdään varaus? | "varaus jokaiselle laitteelle erikseen: 6 tietokonetta ja ps5 ja Nintendo switch" |
 | Voiko yksi henkilö varata useammalle kaverille samaan aikaan? | "yksi henkilö voi varata useammalle kaverille samaan aikaan" |
+
+### Tulkinnat
+
+Näissä asiakkaan sanamuoto oli epätarkka. Tulkinta on kysyjän, ei asiakkaan sanatarkka vastaus.
+
+| Vastaus | Tulkinta |
+| --- | --- |
+| "Kirjautumis koodi on aina eikä sitä tarvitse tehdä kuin kerran" | Kirjautumiskoodi tilataan koulun sähköpostiin kerran, ja sen jälkeen käyttäjä pysyy kirjautuneena (istunto ei vanhene). |
 
 ## Huoneessa selvitettävät
 
@@ -43,18 +59,20 @@ Asiakkaan "katsokaa itse" -vastauksia ei ole vielä kirjattu. Seuraavat asiat ta
 
 ## Kysymättä jääneet
 
-Nämä kysymykset ovat vielä vailla vahvistettua vastausta. Vastaukset kysytään asiakkaalta; niitä ei päätellä nykyisistä muistiinpanoista.
+Nämä kysymykset ovat vielä vailla vahvistettua vastausta. Vastaukset kysytään asiakkaalta; niitä ei päätellä nykyisistä muistiinpanoista. Siihen asti noudatettavat oletukset ovat `docs/havainnot.md`:n osiossa "Avoimet".
 
 | Kysymys | Miksi vastaus tarvitaan |
 | --- | --- |
 | Mitkä ovat kolmen käyttäjäroolin nimet ja mitä kukin saa tehdä? | Roolien määrä on kirjattu, mutta nimet ja oikeudet puuttuvat. |
 | Vahvistaako varauksen yläraja enintään neljä tuntia yhtä varausta kohti, ja voiko varaus jatkua seuraavalle päivälle? | Nykyinen vastaus "4 tuntia kerralla yhdeksi päiväksi" jättää rajan tulkinnan avoimeksi. |
-| Onko varauksen vähimmäiskesto 30 minuuttia? | Vastauksesta "30 minuutia" ei käy ilmi, onko kyse sitovasta alarajasta. |
 | Mitä "lukukausittain, kuukaus-2kuukautta etukäteen" tarkoittaa täsmällisesti: kuinka monta päivää tai kuukautta etukäteen varauksen voi tehdä? | Varaushorisontin vastaus on epäselvä ja sisältää useamman mahdollisen rajan. |
-| Saako samalla opiskelijalla olla useita samanaikaisia tai päällekkäisiä varauksia? | Yhden henkilön varaaminen kavereille on mainittu, mutta opiskelijakohtaista varaussääntöä ei. |
+| Saako varaus alkaa tasan klo 8 ja loppua tasan klo 20? | Kysymys kysyttiin, mutta vastausta ei kirjattu. Aukiolosäännön reunat (alkaa/loppuu tasan rajalla) pitää tietää testejä varten. |
+| Voiko varausta muuttaa tai lyhentää, vai pitääkö se perua ja tehdä uusi? Voiko käynnissä olevan varauksen lopettaa aiemmin? | Vastaus koski vain perumista ennen alkua; muuttamiseen ja kesken lopettamiseen ei vastattu. |
+| Lasketaanko kaverille tehty varaus varaajan vai kaverin kiintiöön? | Vastaus kertoi vain, ettei kaverin tarvitse olla käyttäjä. Ylärajan (4 h) laskentatapa riippuu tästä. |
 | Kun yksi henkilö varaa kavereille, kuka merkitään varaajaksi ja kirjataanko muut osallistujat? | Varaajan ja osallistujien vastuut sekä tunnistetiedot vaikuttavat varaukseen. |
 | Kuka saa perua varauksen, ja koskeeko ennen alkua tehtävän perumisen sääntö sekä varaajaa että henkilökuntaa? | Tilauksessa on perumisen aikaraja, mutta perumisoikeutta ei ole määritelty. |
 | Mitä tapahtuman luonnissa tehdään sen ajalle jo olemassa oleville varauksille? Hylätäänkö tapahtuma, poistetaanko varaukset vai toimitaanko muuten? | Tapahtuman pitää varata koko tila, joten päällekkäisyyden käsittely on päätettävä. |
+| Voivatko kaksi tapahtumaa mennä päällekkäin, ja voiko tapahtuman perua kesken? | Huomattiin domain.md:tä kirjoittaessa: kumpikin tapahtuma varaa koko pelitilan, eikä tapahtuman perumisesta ole sääntöä. |
 | Kuinka pitkä tapahtuma voi olla, ja kuka henkilökunnasta saa luoda tai perua sen? | Tapahtuman kestoa ja käyttöoikeuksia ei ole täsmennetty. |
 | Mitä tapahtumasta ilmoitetaan, kenelle ja mitä kanavaa käyttäen? | Ilmoitusjärjestelmä on mainittu, mutta ilmoituksen sisältö, vastaanottajat ja toimitustapa puuttuvat. |
 | Mitä "vapaana juuri nyt ja tänään" tarkoittaa näkymässä: näytetäänkö vapaat pisteet, varatut aikavälit vai molemmat? | Vapaan näkymän sisältö ja aikarajaus on täsmennettävä. |

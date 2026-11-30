@@ -1,0 +1,25 @@
+# Sama lista kuin docs/versiohallinta.md, "Mitä ei repoon"
+
+# Build-tulokset
+bin/
+obj/
+TestResults/
+
+# Paikalliset tietokannat
+*.db
+*.db-shm
+*.db-wal
+
+# Paikalliset asetukset ja salaisuudet
+appsettings.*.local.json
+.env
+*.pfx
+secrets.json
+
+# Editorit
+.vs/
+.idea/
+*.user
+
+# Opiskelijan oma tarkistuskopio
+docs/tarkistus.md
