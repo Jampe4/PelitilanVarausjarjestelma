@@ -115,3 +115,13 @@ Alla olevat oletukset ovat väliaikaisia päätöksiä, joiden mukaan toimitaan,
 ## Kuvat
 
 Kuvia ei ole vielä otettu. Ota myöhemmin kuvat pelitilasta ja laitteista sekä oven ilmoituksesta, jos sellainen on. Lisää kuvat `docs/images/`-kansioon ja päivitä tähän niiden nimet.
+
+## Koeajo
+
+Spec 001, askel 1 (kehikko), suunnittelutila ensin. Työkalu: Claude Code.
+
+- **Missä agentti kysyi:** suunnitelmassa ennen ensimmäistäkään komentoa: rivinvaihdot (`.editorconfig` vaatii LF:n), `coverlet.collector` (ei sallittujen pakettien listalla), mallipohjan `.http`-tiedosto ja ensimmäisen commitin vanha sisältö. Lopetusviestissä se kysyi vielä mallipohjan `launchUrl`-jäänteestä ja siitä, milloin feature-haara pushataan. Ennen aloitusta se tarkisti versiohallinta.md:n alustuksen kohdat 1–6.
+- **Missä se arvasi:** se väitti, että webapi-mallipohja asettaa `<InvariantGlobalization>true`, mutta riviä ei ole `Pelihuone.Api.csproj`:ssa. Agentti päätteli tiedoston sisällön tarkistamatta sitä. Tarkistukset ajoin siksi itse.
+- **Mikä lause puuttui:** kuvauksessa ei ollut gitin rivinvaihtoasetusta (`core.autocrlf input`), käskyä poistaa `coverlet.collector` ja mallipohjan jäänteet (`launchUrl`) eikä sääntöä siitä, milloin feature-haara pushataan.
+
+Kerrokset olivat oikein: viittaukset vastasivat arkkitehtuuri.md:n Suunta-osiota, Domainissa ei ollut paketteja eikä viittauksia, ja askel oli yksi commit. Johtaja ei kirjoittanut C#-koodia. Build, test ja format olivat vihreitä myös omassa ajossani.
